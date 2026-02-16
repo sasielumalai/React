@@ -1,0 +1,35 @@
+{
+
+"courses":[
+    
+        { 
+            "id":1,
+            "name":"HTML",
+          "price":199,
+          "image":"http://localhost:3000/assets/ABH.jpg",
+           "rating":5
+        },
+          {
+            "id":2,
+             "name":"CSS",
+         "price":299,
+          "image":"http://localhost:3000/assets/ABV.jpg",
+           "rating":5
+        },
+         {
+            "id":3,
+            "name":"JS",
+            "price":399,
+            "image":"http://localhost:3000/assets/ABD.jpg",
+            "rating":4
+        },
+        {
+            "id":4,
+            "name":"React",
+            "price":499,
+            "image":"http://localhost:3000/assets/ABD.jpg",
+            "rating":4
+        }
+    
+    ]
+}

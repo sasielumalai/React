@@ -1,0 +1,17 @@
+
+/* Global css */
+
+.card{
+  background-color: aquamarine;
+  max-width: 200px;
+  border:1px solid black;
+  border-radius: 5px;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  margin:20px;
+  padding: 2px;
+  display: inline-block;
+}
+.card img{
+  width:200px;
+}
